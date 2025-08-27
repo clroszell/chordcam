@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "ChordCam Extension for Strum Machine",
+  "version": "1.0.0",
+  "content_scripts": [
+    {
+      "matches": ["https://strummachine.com/app/*"],
+      "js": ["app.js"],
+      "css": ["style.css"]
+    }
+  ],
+  "web_accessible_resources": [
+  {
+    "resources": ["images/*.jpg"],
+    "matches": ["<all_urls>"]
+  }
+]
+}
