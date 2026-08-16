@@ -126,10 +126,12 @@ function createToggleSwitch() {
 
   //add the toggleSwitch between the elements in the header
   function tryAppend() {
-    const mainHeader = document.querySelector(".musicPageHeader-main");
-    const leftNav = document.querySelector(".musicPageHeader-leftNav");
-    if (leftNav) {
-      mainHeader.insertBefore(toggleDiv, leftNav.nextSibling);
+    const bandButton = document.querySelector(".bandButton");
+    if (bandButton) {
+      console.log("found band")
+    }
+    if (bandButton) {
+      bandButton.parentNode.insertBefore(toggleDiv, bandButton);
       toggleDiv.append(toggleSwitch);
       toggleDiv.append(chordCamText);
 
